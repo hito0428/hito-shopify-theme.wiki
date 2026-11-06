@@ -122,7 +122,7 @@ GA4 看到这个链接就知道：**这个用户来自 Facebook 的圣诞靴子�
 
 ### 用 Google 官方 UTM 生成器（复制粘贴就行）
 
-**地址**：https://ga-dev-tools.google.com/utm-campaign-builder/
+**地址**：https://ga-dev-tools.google/campaign-url-builder/
 
 ### 操作步骤图解
 
@@ -215,7 +215,7 @@ A：**不用重发**。老链接的用户已经被记成 Direct 了，改不了�
 ║  121Shoes UTM 快速参考卡                                                  ║
 ╠══════════════════════════════════════════════════════════════════════════╣
 ║                                                                          ║
-║  生成器：ga-dev-tools.google.com/utm-campaign-builder                     ║
+║  生成器：https://ga-dev-tools.google/campaign-url-builder/                ║
 ║                                                                          ║
 ║  source 固定 5 个：                                                       ║
 ║    facebook | instagram | google_ads | mailchimp | tiktok                ║
